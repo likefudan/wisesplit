@@ -15,21 +15,21 @@
   },
   "dependencies": {
     "hono": "^4.13.12",
-    "jose": "^6.2.12",
-    "preact": "^11.0.0",
+    "jose": "^6.3.1",
+    "preact": "^11.3.0",
     "preact-iso": "^2.12.2"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.6",
-    "@biomejs/biome": "2.5.15",
-    "@cloudflare/vitest-pool-workers": "^0.22.0",
-    "@cloudflare/workers-types": "^5.20261001.1",
-    "@playwright/test": "^1.63.0",
+    "@babel/core": "^8.1.9",
+    "@biomejs/biome": "2.6.12",
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "@playwright/test": "^1.66.1",
     "@preact/preset-vite": "^2.10.6",
-    "preact-render-to-string": "^6.8.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.1",
-    "vitest": "^4.1.11",
-    "wrangler": "^4.145.0"
+    "preact-render-to-string": "^6.8.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.177.0"
   }
 }
